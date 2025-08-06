@@ -1,0 +1,87 @@
+2025-08-02 23:08:06,869 - ERROR - خطا در نمایش مدیریت کاربران: name 'EnhancedUserManagementDialog' is not defined
+2025-08-02 23:08:06,872 - ERROR - Traceback (most recent call last):
+  File "D:\phthon\itsearch_app_packageoffice2\enhanced_user_manager.py", line 237, in show_enhanced_user_management
+    EnhancedUserManagementDialog(parent, user_manager, current_user)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'EnhancedUserManagementDialog' is not defined
+
+2025-08-02 23:10:18,001 - INFO - کاربر با موفقیت حذف شد
+2025-08-02 23:10:27,328 - INFO - کاربر با موفقیت حذف شد
+2025-08-02 23:11:22,140 - ERROR - خطا در ایجاد کاربر: table secure_users has no column named created_by
+2025-08-02 23:11:22,141 - ERROR - NoneType: None
+
+2025-08-02 23:16:19,144 - INFO - کاربر با موفقیت ایجاد شد
+2025-08-02 23:17:02,642 - INFO - نقش کاربر با موفقیت تغییر یافت
+2025-08-02 23:17:09,240 - INFO - کاربر فعال شد
+2025-08-02 23:18:25,857 - INFO - کاربر فعال شد
+2025-08-03 02:09:43,433 - INFO - نقش کاربر با موفقیت تغییر یافت
+2025-08-03 02:09:47,630 - INFO - کاربر فعال شد
+2025-08-03 02:47:51,904 - ERROR - Tkinter callback error: 
+2025-08-03 02:47:51,931 - ERROR - Traceback (most recent call last):
+  File "D:\phthon\itsearch_app_packageoffice2\itsearch.py", line 2265, in show_root_user_management
+    show_enhanced_user_management_frame(self.root, self.DB_NAME, self.current_user)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\phthon\itsearch_app_packageoffice2\enhanced_user_manager.py", line 519, in show_enhanced_user_management_frame
+  File "D:\phthon\itsearch_app_packageoffice2\enhanced_user_manager.py", line 209, in __init__
+    self.refresh_user_list()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\phthon\itsearch_app_packageoffice2\enhanced_user_manager.py", line 354, in refresh_user_list
+    "نقش": 120,
+    
+AttributeError: 'Style' object has no attribute 'measure'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\phthon\itsearch_app_packageoffice2\itsearch.py", line 2269, in show_root_user_management
+    show_error_message(get_text(self.language, "error"), error_msg, user=getattr(self, 'current_user', None))
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\phthon\itsearch_app_packageoffice2\itsearch.py", line 105, in show_error_message
+    messagebox.showerror(title, message, parent=parent)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\tkinter\messagebox.py", line 98, in showerror
+    return _show(title, message, ERROR, OK, **options)
+  File "C:\Python313\Lib\tkinter\messagebox.py", line 76, in _show
+    res = Message(**options).show()
+  File "C:\Python313\Lib\tkinter\commondialog.py", line 45, in show
+    s = master.tk.call(self.command, *master._options(self.options))
+KeyboardInterrupt
+
+Tkinter callback error: 
+Traceback (most recent call last):
+  File "D:\phthon\itsearch_app_packageoffice2\itsearch.py", line 2265, in show_root_user_management
+    show_enhanced_user_management_frame(self.root, self.DB_NAME, self.current_user)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\phthon\itsearch_app_packageoffice2\enhanced_user_manager.py", line 519, in show_enhanced_user_management_frame
+  File "D:\phthon\itsearch_app_packageoffice2\enhanced_user_manager.py", line 209, in __init__
+    self.refresh_user_list()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\phthon\itsearch_app_packageoffice2\enhanced_user_manager.py", line 354, in refresh_user_list
+    "نقش": 120,
+    
+AttributeError: 'Style' object has no attribute 'measure'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python313\Lib\tkinter\__init__.py", line 2068, in __call__
+    return self.func(*args)
+           ~~~~~~~~~^^^^^^^
+  File "D:\phthon\itsearch_app_packageoffice2\itsearch.py", line 2269, in show_root_user_management
+    show_error_message(get_text(self.language, "error"), error_msg, user=getattr(self, 'current_user', None))
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\phthon\itsearch_app_packageoffice2\itsearch.py", line 105, in show_error_message
+    messagebox.showerror(title, message, parent=parent)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\tkinter\messagebox.py", line 98, in showerror
+    return _show(title, message, ERROR, OK, **options)
+  File "C:\Python313\Lib\tkinter\messagebox.py", line 76, in _show
+    res = Message(**options).show()
+  File "C:\Python313\Lib\tkinter\commondialog.py", line 45, in show
+    s = master.tk.call(self.command, *master._options(self.options))
+KeyboardInterrupt
+
+2025-08-03 03:23:18,816 - INFO - کاربر با موفقیت حذف شد

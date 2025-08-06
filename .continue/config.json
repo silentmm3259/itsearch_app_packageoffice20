@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "title": "Phi3 (سریع و سبک)",
+      "model": "phi3",
+      "provider": "ollama",
+      "baseUrl": "http://localhost:11434"
+    },
+    {
+      "title": "Gemma3 (پاسخ‌های دقیق‌تر)",
+      "model": "gemma3",
+      "provider": "ollama",
+      "baseUrl": "http://localhost:11434"
+    }
+  ]
+}

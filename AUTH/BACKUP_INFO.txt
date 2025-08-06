@@ -1,0 +1,9 @@
+Authentication System Backup
+Backup created at: 2025-08-04 21:40:10
+
+Files included:
+- new_auth_system.py
+- test_auth.py
+- setup_auth.py
+- AUTH_README.md
+- requirements.txt

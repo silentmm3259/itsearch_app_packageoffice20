@@ -1,0 +1,24 @@
+{
+  "filename": "backup_20250729_230046.db",
+  "created_at": "2025-07-29T23:00:46.745765",
+  "created_by": "ROOT",
+  "description": null,
+  "original_size": 167936,
+  "backup_size": 167936,
+  "tables": [
+    "users_new",
+    "sqlite_sequence",
+    "users",
+    "password_history",
+    "login_attempts",
+    "rooms_new",
+    "data_centers",
+    "ip_ranges",
+    "rooms",
+    "datacenters",
+    "hq_info",
+    "ip_reservations",
+    "secure_users",
+    "user_activity_log"
+  ]
+}

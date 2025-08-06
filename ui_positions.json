@@ -1,0 +1,18 @@
+{
+  "positions": {
+    "Floor": {
+      "type": "field",
+      "row": 0,
+      "column": 0,
+      "updated_by": "ROOT",
+      "updated_at": "2025-06-29 20:09:25"
+    },
+    "Corridor": {
+      "type": "field",
+      "row": 0,
+      "column": 3,
+      "updated_by": "ROOT",
+      "updated_at": "2025-06-29 20:09:29"
+    }
+  }
+}

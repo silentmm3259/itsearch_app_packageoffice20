@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block title %}مشاهده لاگ‌ها | ITSearch Network{% endblock %}
+{% block content %}
+<div class="users-card animate__animated animate__fadeInUp">
+    <div class="users-title">مشاهده لاگ‌های سیستم</div>
+    <div class="mb-4">
+        <h5>لاگ داشبورد (dashboard.log)</h5>
+        <pre style="background:#f3f4f6;max-height:300px;overflow:auto;direction:ltr;font-size:0.95rem;padding:1rem;border-radius:0.5rem;">{{ dashboard_log }}</pre>
+    </div>
+    <div class="mb-4">
+        <h5>لاگ خطاها (errors.log)</h5>
+        <pre style="background:#fef2f2;max-height:300px;overflow:auto;direction:ltr;font-size:0.95rem;padding:1rem;border-radius:0.5rem;">{{ errors_log }}</pre>
+    </div>
+    <div class="text-end">
+        <a href="{{ url_for('views.dashboard') }}" class="btn btn-secondary">بازگشت به داشبورد</a>
+    </div>
+</div>
+{% endblock %}
+{% block head %}
+<style>
+    .users-card {
+        max-width: 900px;
+        margin: 7vh auto;
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+        border-radius: 1.5rem;
+        background: #fff;
+        padding: 2.5rem 2rem 2rem 2rem;
+        animation: fadeInUp 1s;
+    }
+    .users-title {
+        font-weight: 700;
+        font-size: 2rem;
+        color: #3b82f6;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+    pre {
+        font-family: 'Vazirmatn', 'Consolas', 'monospace';
+    }
+</style>
+{% endblock %} 

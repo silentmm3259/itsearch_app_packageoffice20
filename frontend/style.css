@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(120deg, #2980b9, #6dd5fa, #fff);
+    min-height: 100vh;
+}
+.centered {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    animation: fadeIn 1s;
+}
+form {
+    background: #fff;
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 300px;
+    animation: slideDown 0.7s;
+}
+input {
+    padding: 0.7rem;
+    border: 1px solid #b2bec3;
+    border-radius: 8px;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s;
+}
+input:focus {
+    border: 1.5px solid #2980b9;
+}
+button {
+    padding: 0.7rem;
+    background: linear-gradient(90deg, #2980b9, #6dd5fa);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+button:hover {
+    background: linear-gradient(90deg, #6dd5fa, #2980b9);
+    transform: translateY(-2px) scale(1.03);
+}
+.error {
+    color: #e74c3c;
+    font-size: 0.95rem;
+    min-height: 1.2em;
+    text-align: center;
+}
+.hidden {
+    display: none !important;
+}
+#dashboard {
+    padding: 2rem;
+    animation: fadeIn 1s;
+}
+#menus {
+    margin: 2rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.menu-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(44, 62, 80, 0.13);
+    padding: 1.5rem 2rem;
+    min-width: 220px;
+    transition: box-shadow 0.2s, transform 0.2s;
+    cursor: pointer;
+    animation: popIn 0.7s;
+}
+.menu-card:hover {
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+    transform: translateY(-4px) scale(1.04);
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideDown {
+    from { transform: translateY(-40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes popIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

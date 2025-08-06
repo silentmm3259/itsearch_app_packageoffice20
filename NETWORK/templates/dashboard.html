@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block title %}داشبورد | ITSearch Network{% endblock %}
+{% block content %}
+    <div class="dashboard-card animate__animated animate__fadeInUp">
+        <div class="dashboard-title">داشبورد مدیریت شبکه</div>
+        <div class="dashboard-desc">خوش آمدید، <b>ROOT</b> عزیز!<br>شما دسترسی کامل به سامانه دارید.</div>
+        <a href="{{ url_for('auth.logout') }}" class="btn btn-logout w-100">خروج</a>
+    </div>
+{% endblock %}
+{% block head %}
+<style>
+    .dashboard-card {
+        max-width: 600px;
+        margin: 10vh auto;
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+        border-radius: 1.5rem;
+        background: #fff;
+        padding: 2.5rem 2rem 2rem 2rem;
+        animation: fadeInUp 1s;
+    }
+    .dashboard-title {
+        font-weight: 700;
+        font-size: 2.2rem;
+        color: #6366f1;
+        margin-bottom: 1.5rem;
+        text-align: center;
+    }
+    .dashboard-desc {
+        font-size: 1.2rem;
+        color: #334155;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+    .btn-logout {
+        background: linear-gradient(90deg, #f43f5e 0%, #6366f1 100%);
+        border: none;
+        font-weight: 700;
+        color: #fff;
+        transition: 0.2s;
+    }
+    .btn-logout:hover {
+        background: linear-gradient(90deg, #6366f1 0%, #f43f5e 100%);
+    }
+</style>
+{% endblock %} 

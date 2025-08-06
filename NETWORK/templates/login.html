@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود | ITSearch Network</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        body {
+            font-family: 'Vazirmatn', Vazir, Tahoma, Arial, sans-serif;
+            background: linear-gradient(135deg, #e0e7ff 0%, #f8fafc 100%);
+            min-height: 100vh;
+        }
+        .login-card {
+            max-width: 400px;
+            margin: 7vh auto;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.2);
+            border-radius: 1.5rem;
+            background: #fff;
+            padding: 2.5rem 2rem 2rem 2rem;
+            animation: fadeInDown 1s;
+        }
+        .login-title {
+            font-weight: 700;
+            font-size: 2rem;
+            color: #3b82f6;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .form-label {
+            font-weight: 500;
+        }
+        .btn-primary {
+            background: linear-gradient(90deg, #6366f1 0%, #3b82f6 100%);
+            border: none;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(90deg, #3b82f6 0%, #6366f1 100%);
+        }
+        .toast-container {
+            position: fixed;
+            top: 1rem;
+            left: 1rem;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card animate__animated animate__fadeInDown">
+        <div class="login-title">ورود به سامانه مدیریت شبکه</div>
+        <form method="post" autocomplete="off">
+            <div class="mb-3">
+                <label for="username" class="form-label">نام کاربری</label>
+                <input type="text" class="form-control" id="username" name="username" required autofocus>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">رمز عبور</label>
+                <input type="password" class="form-control" id="password" name="password" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">ورود</button>
+        </form>
+    </div>
+
+    <div class="toast-container">
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% if messages %}
+            {% for category, message in messages %}
+              <div class="toast align-items-center text-bg-{{ 'danger' if category=='danger' else ('success' if category=='success' else 'info') }} border-0 show animate__animated animate__fadeInLeft" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="4000">
+                <div class="d-flex">
+                  <div class="toast-body">
+                    {{ message }}
+                  </div>
+                  <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+                </div>
+              </div>
+            {% endfor %}
+          {% endif %}
+        {% endwith %}
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // نمایش خودکار Toastها
+        document.querySelectorAll('.toast').forEach(function(toastEl) {
+            new bootstrap.Toast(toastEl, { delay: 4000 }).show();
+        });
+    </script>
+</body>
+</html> 
